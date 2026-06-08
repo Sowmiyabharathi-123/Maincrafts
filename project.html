@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fragrance Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#fffaf7;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#8b5e3c;
+}
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:20px;
+    font-weight:500;
+}
+nav a:hover{
+    color:#8b5e3c;
+}
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color: gainsboro;
+    background:linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+    url(https://fashionartperfumesmagazine.com/wp-content/uploads/2024/07/chanel-no5-pexels-laurachouette-22589328-scaled-e1720434702747.jpg);
+    background-size:cover;
+    background-position:center;
+}
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+.hero-content p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+.btn{
+    background:#d4a373;
+    color:white;
+    padding:12px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+.btn:hover{
+    background:#8b5e3c;
+}
+.features{
+    padding:70px 8%;
+    text-align:center;
+}
+.features h2{
+    margin-bottom:40px;
+    color:#8b5e3c;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+}
+.card h3{
+    color:#8b5e3c;
+    margin-bottom:10px;
+}
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+footer a{
+    color:#f4c095;
+    text-decoration:none;
+    margin:0 10px;
+}
+@media(max-width:768px){
+    .hero-content h1{
+        font-size:38px;
+    }
+    header{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Essence</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Luxury Fragrance Collection</h1>
+        <p>Experience elegance with long-lasting premium perfumes.</p>
+        <a href="#" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Our Features</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Premium Quality</h3>
+            <p>Made with the finest fragrance ingredients.</p>
+        </div>
+
+        <div class="card">
+            <h3>Long Lasting</h3>
+            <p>Fresh and elegant scent throughout the day.</p>
+        </div>
+
+        <div class="card">
+            <h3>Luxury Packaging</h3>
+            <p>Beautifully designed bottles and gift boxes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fast Delivery</h3>
+            <p>Quick and secure shipping to your doorstep.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Essence Fragrances | Home | About | Contact</p>
+</footer>
+
+</body>
+</html>
